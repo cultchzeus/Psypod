@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap');
+
+:root {
+  --sky-color: #A9DEF9;
+  --space-color: #0B0D17;
+  --font-main: 'Outfit', sans-serif;
+  --text-light: #ffffff;
+  --text-dark: #121212;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--sky-color); /* Initial color */
+  color: var(--text-light);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100vw;
+  /* min-height will be determined by content, but we will have long scrub sections */
+}
+
+/* Utilities for hiding scrollbars if desired */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 4px;
+}
+
+.gpu-accel {
+  will-change: transform;
+  transform: translateZ(0);
+}

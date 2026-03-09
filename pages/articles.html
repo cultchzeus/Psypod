@@ -1,0 +1,95 @@
+<div class="page-container" id="articles-page">
+  <div class="page-header">
+    <a href="/" class="back-btn" data-link>← Back to Orbit</a>
+    <h1>The Library of Knowledge</h1>
+    <p>Read insightful articles to expand your mind.</p>
+  </div>
+  
+  <div class="articles-grid">
+    <div class="article-card">
+      <div class="article-img placeholder-img"></div>
+      <div class="article-content">
+        <span class="category">Psychology</span>
+        <h3>The Power of Atomic Habits</h3>
+        <p>A comprehensive guide to building habits that last and breaking the ones that don't.</p>
+        <button class="read-btn">Read More</button>
+      </div>
+    </div>
+    
+    <div class="article-card">
+      <div class="article-img placeholder-img"></div>
+      <div class="article-content">
+        <span class="category">Productivity</span>
+        <h3>Deep Work in a Distracted World</h3>
+        <p>Rules for focused success in an increasingly noisy and chaotic environment.</p>
+        <button class="read-btn">Read More</button>
+      </div>
+    </div>
+    
+    <div class="article-card">
+      <div class="article-img placeholder-img"></div>
+      <div class="article-content">
+        <span class="category">Mindfulness</span>
+        <h3>The Art of Stillness</h3>
+        <p>Why sitting quietly in a room might be the most urgent thing you need to do.</p>
+        <button class="read-btn">Read More</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* Scoped styles applied globally by Vite import, prefixed defensively */
+#articles-page h1 { font-family: 'Outfit', sans-serif; font-size: 3rem; margin-bottom: 0.5rem; }
+#articles-page .page-header p { color: #aaa; margin-bottom: 3rem; font-size: 1.1rem; }
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.article-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.article-card:hover { transform: translateY(-5px); }
+
+.article-card .placeholder-img {
+  height: 200px;
+  background: linear-gradient(45deg, #111, #222);
+}
+
+.article-content { padding: 1.5rem; }
+
+.article-content .category {
+  font-size: 0.8rem;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.article-content h3 { font-family: 'Outfit', sans-serif; font-size: 1.5rem; margin-bottom: 0.5rem; }
+
+.article-content p { color: #aaa; font-size: 0.9rem; margin-bottom: 1.5rem; line-height: 1.6; }
+
+.read-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.read-btn:hover { background: white; color: black; }
+</style>

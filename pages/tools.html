@@ -1,0 +1,101 @@
+<div class="page-container" id="tools-page">
+  <div class="page-header">
+    <a href="/" class="back-btn" data-link>← Back to Orbit</a>
+    <h1>Engines of Productivity</h1>
+    <p>Curated tools and resources to build your future.</p>
+  </div>
+  
+  <div class="tools-grid">
+    
+    <div class="tool-section">
+      <h2>Recommended Tools</h2>
+      <div class="tool-list">
+        <div class="tool-item">
+          <div class="tool-icon">N</div>
+          <div class="tool-info">
+            <h4>Notion</h4>
+            <p>The all-in-one workspace for your notes and projects.</p>
+          </div>
+        </div>
+        
+        <div class="tool-item">
+          <div class="tool-icon">O</div>
+          <div class="tool-info">
+            <h4>Obsidian</h4>
+            <p>A second brain, for you, forever. Offline-first knowledge base.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="tool-section">
+      <h2>Curated Books</h2>
+      <div class="tool-list">
+         <div class="tool-item">
+          <div class="tool-icon" style="background: #e67e22;">B</div>
+          <div class="tool-info">
+            <h4>Thinking, Fast and Slow</h4>
+            <p>Daniel Kahneman's deep dive into cognitive biases.</p>
+          </div>
+        </div>
+        
+         <div class="tool-item">
+          <div class="tool-icon" style="background: #3498db;">B</div>
+          <div class="tool-info">
+            <h4>Make Time</h4>
+            <p>Focus on what matters every day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+#tools-page h1 { font-family: 'Outfit', sans-serif; font-size: 3rem; margin-bottom: 0.5rem; }
+#tools-page h2 { font-family: 'Outfit', sans-serif; font-size: 2rem; margin-bottom: 1.5rem; font-weight: 400;}
+#tools-page .page-header p { color: #aaa; margin-bottom: 3rem; font-size: 1.1rem; }
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+@media (max-width: 768px) {
+  .tools-grid { grid-template-columns: 1fr; }
+}
+
+.tool-list { display: flex; flex-direction: column; gap: 1rem; }
+
+.tool-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  padding: 1.5rem;
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.tool-item:hover { transform: translateX(10px); }
+
+.tool-icon {
+  width: 60px;
+  height: 60px;
+  background: #222;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+  color: white;
+}
+
+.tool-info h4 { font-size: 1.2rem; margin-bottom: 0.2rem; }
+.tool-info p { color: #aaa; font-size: 0.9rem; margin: 0;}
+</style>

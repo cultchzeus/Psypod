@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Psypod - Cinematic Journey</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Permanent Header -->
+    <header id="main-header">
+      <div class="logo">
+        <a href="/" data-link>psypod</a>
+      </div>
+      <nav class="nav-links">
+        <a href="#login">Sign Up / Log In</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Main Canvas for Rendering Frames -->
+    <div id="canvas-container">
+      <canvas id="hero-lightpass"></canvas>
+    </div>
+
+    <!-- Scroll Content Overlay Mapping the 6 Sequences -->
+    <div id="scroll-content">
+      <section class="seq-section" id="seq-1">
+        <!-- Sequence 1: Rocket Launch -->
+        <div class="content">
+          <h1>Welcome to Psypod</h1>
+          <p>Embark on a journey to improve your quality of life.</p>
+          <div class="scroll-indicator">
+            <span>Scroll Down to Launch</span>
+            <div class="mouse"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seq-section" id="seq-2">
+        <!-- Sequence 2: Rocket Crash / Impact -->
+      </section>
+
+      <section class="seq-section" id="seq-3">
+        <!-- Sequence 3: Empty / Interstitial -->
+      </section>
+
+      <section class="seq-section" id="seq-4">
+        <!-- Sequence 4: Book Planet -->
+        <div class="content planet-interaction" id="planet-books">
+          <h2>The Hub of Knowledge</h2>
+          <p>Explore articles to expand your mind.</p>
+          <a href="/articles" class="explore-btn" data-link>Enter Library</a>
+        </div>
+      </section>
+
+      <section class="seq-section" id="seq-5">
+        <!-- Sequence 5: Mechanical Planet -->
+        <div class="content planet-interaction" id="planet-tools">
+          <h2>Engines of Productivity</h2>
+          <p>Discover tools and resources to build your future.</p>
+          <a href="/tools" class="explore-btn" data-link>Explore Tools</a>
+        </div>
+      </section>
+
+      <section class="seq-section" id="seq-6">
+        <!-- Sequence 6: Network Planet -->
+        <div class="content planet-interaction" id="planet-network">
+          <h2>The Global Connect</h2>
+          <p>Share ideas, discuss, and track your daily wins.</p>
+          <a href="/community" class="explore-btn" data-link>Join Community</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- App Container for Routing Inner Pages -->
+    <div id="app"></div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
