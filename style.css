@@ -147,6 +147,7 @@ canvas {
   border: 1px solid var(--glass-border);
   opacity: 0; /* Animated with GSAP */
   visibility: hidden; /* GSAP autoAlpha handles visibility & pointer events */
+  pointer-events: auto; /* Allow clicking buttons inside content */
 }
 
 .content h1, .content h2 {
